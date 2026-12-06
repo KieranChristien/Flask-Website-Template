@@ -123,7 +123,7 @@ def load_config() -> dict[str, object]:
         ),
 
         "RATELIMIT_STORAGE_URI": get_optional_env(
-            "STORAGE_URI",
+            "RATELIMIT_STORAGE_URI",
             "memory://"
         ),
 
